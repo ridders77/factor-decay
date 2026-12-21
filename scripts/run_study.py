@@ -34,6 +34,18 @@ def main() -> None:
     save(study.age_profile(main_p, w["main"]), "age_profile")
     save(pd.concat([study.publication_vs_calendar(p, s).assign(sample=n)
                     for n, p in panels.items() for s in (0.0, 0.2)]), "h3_publication_vs_calendar")
+    fu = []
+    for n, p in panels.items():
+        fu.append(study.by_calendar_period(p, w[n]).assign(test="by calendar period", sample=n))
+        fu.append(study.step_by_status(p, w[n]).assign(test="step after 2003", sample=n))
+    fu.append(study.by_calendar_period(study.without_years(main_p, 1998, 2002), w["main"]).assign(test="by calendar period", sample="main without 1998-2002"))
+    fu.append(study.step_by_status(study.without_years(main_p, 1998, 2002), w["main"]).assign(test="step after 2003", sample="main without 1998-2002"))
+    save(pd.concat(fu), "followups_added_later")
+    nodot = {n: study.without_years(p, 1998, 2002) for n, p in panels.items()}
+    save(pd.concat([study.publication_vs_calendar(p, s).assign(sample=n) for n, p in nodot.items() for s in (0.0, 0.2)]),
+         "h3_without_1998_2002_added_later")
+    save(pd.concat([study.cohort_speed(p, w[n]).assign(sample=n) for n, p in nodot.items()]),
+         "h2_without_1998_2002_added_later")
     traits = study.in_sample_traits(main_p, data.load_panel(DATA, data.LIQUID))
     tab, info = study.trait_regression(main_p, traits)
     save(tab, "h4_traits")

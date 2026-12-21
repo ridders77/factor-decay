@@ -1,0 +1,25 @@
+quantity,estimate,se,t,ci_low,ci_high,pct_of_in_sample,months,min_unpublished,sample
+post-sample,-0.12136,0.05196,-2.33558,-0.22321,-0.01952,-17.84835,1134,0.0,main
+post-publication,-0.10883,0.07082,-1.53676,-0.24763,0.02997,-16.00514,1134,0.0,main
+post-publication minus post-sample,0.01253,0.06355,0.19721,-0.11203,0.13709,1.84321,1134,0.0,main
+post-sample,-0.16733,0.05637,-2.96818,-0.27782,-0.05683,-24.58762,966,0.2,main
+post-publication,-0.19977,0.08114,-2.4622,-0.3588,-0.04075,-29.35522,966,0.2,main
+post-publication minus post-sample,-0.03244,0.07289,-0.44511,-0.17531,0.11042,-4.76759,966,0.2,main
+post-sample,-0.18637,0.0535,-3.48318,-0.29124,-0.0815,-29.07541,1140,0.0,clear + likely
+post-publication,-0.12967,0.08159,-1.58926,-0.2896,0.03025,-20.23048,1140,0.0,clear + likely
+post-publication minus post-sample,0.05669,0.06304,0.89927,-0.06687,0.18026,8.84493,1140,0.0,clear + likely
+post-sample,-0.24238,0.05835,-4.15404,-0.35674,-0.12802,-37.78875,960,0.2,clear + likely
+post-publication,-0.21881,0.09598,-2.27974,-0.40692,-0.03069,-34.11393,960,0.2,clear + likely
+post-publication minus post-sample,0.02357,0.07542,0.31253,-0.12425,0.17139,3.67481,960,0.2,clear + likely
+post-sample,-0.08292,0.04553,-1.82119,-0.17216,0.00632,-16.82989,1134,0.0,large stocks
+post-publication,-0.08097,0.05781,-1.40068,-0.19428,0.03233,-16.43446,1134,0.0,large stocks
+post-publication minus post-sample,0.00195,0.04771,0.04083,-0.09157,0.09546,0.39543,1134,0.0,large stocks
+post-sample,-0.10787,0.04824,-2.23624,-0.20241,-0.01332,-21.86707,966,0.2,large stocks
+post-publication,-0.14264,0.06542,-2.18026,-0.27088,-0.01441,-28.91655,966,0.2,large stocks
+post-publication minus post-sample,-0.03477,0.05293,-0.65703,-0.13851,0.06896,-7.04948,966,0.2,large stocks
+post-sample,-0.16273,0.06288,-2.58805,-0.28597,-0.03949,-34.31223,1134,0.0,value-weighted
+post-publication,-0.24426,0.08444,-2.89271,-0.40976,-0.07876,-51.50391,1134,0.0,value-weighted
+post-publication minus post-sample,-0.08153,0.06774,-1.20368,-0.2143,0.05123,-17.19169,1134,0.0,value-weighted
+post-sample,-0.18337,0.06694,-2.73934,-0.31457,-0.05217,-38.62273,966,0.2,value-weighted
+post-publication,-0.31569,0.09591,-3.29164,-0.50367,-0.12771,-66.49335,966,0.2,value-weighted
+post-publication minus post-sample,-0.13232,0.07722,-1.71352,-0.28368,0.01903,-27.87061,966,0.2,value-weighted

@@ -1,0 +1,45 @@
+quantity,estimate,ci_low,ci_high,cohort,signals,in_sample_mean,change_pct_month,se,sample
+post-sample,-48.4613,-75.80685,-20.24686,published to 2003,47.0,0.77129,-0.37377,,main
+years 1-5,-23.67564,-49.15723,11.7477,published to 2003,47.0,0.77129,-0.18261,,main
+after year 5,-65.1846,-81.83642,-45.19446,published to 2003,47.0,0.77129,-0.50276,,main
+post-sample,-52.08101,-71.71298,-26.21312,published 2004-2008,76.0,0.65273,-0.33995,,main
+years 1-5,-62.61636,-90.53855,-27.38573,published 2004-2008,76.0,0.65273,-0.40871,,main
+after year 5,-54.18484,-81.24153,-19.32326,published 2004-2008,76.0,0.65273,-0.35368,,main
+post-sample,-41.31831,-65.16811,-14.70045,published 2009 on,42.0,0.62702,-0.25907,,main
+years 1-5,-61.89737,-78.74916,-43.67769,published 2009 on,42.0,0.62702,-0.38811,,main
+after year 5,-49.89257,-82.47746,-17.17581,published 2009 on,42.0,0.62702,-0.31284,,main
+post-sample,7.14299,-29.676,45.38127,last minus first,,,,18.96197,main
+years 1-5,-38.22173,-79.78106,-5.95839,last minus first,,,,18.50964,main
+post-sample,-52.97889,-82.82082,-26.49403,published to 2003,70.0,0.70768,-0.37492,,clear + likely
+years 1-5,-22.61112,-47.73674,11.73881,published to 2003,70.0,0.70768,-0.16001,,clear + likely
+after year 5,-64.31576,-81.75655,-42.41008,published to 2003,70.0,0.70768,-0.45515,,clear + likely
+post-sample,-51.58746,-68.06317,-30.39052,published 2004-2008,85.0,0.63542,-0.3278,,clear + likely
+years 1-5,-60.82216,-92.35019,-23.05049,published 2004-2008,85.0,0.63542,-0.38647,,clear + likely
+after year 5,-45.43355,-72.4201,-11.45813,published 2004-2008,85.0,0.63542,-0.28869,,clear + likely
+post-sample,-42.46038,-66.91446,-15.66751,published 2009 on,54.0,0.56326,-0.23916,,clear + likely
+years 1-5,-59.02067,-77.14857,-40.44765,published 2009 on,54.0,0.56326,-0.33244,,clear + likely
+after year 5,-54.51786,-82.65476,-28.14828,published 2009 on,54.0,0.56326,-0.30708,,clear + likely
+post-sample,10.51851,-26.04068,50.96169,last minus first,,,,19.40474,clear + likely
+years 1-5,-36.40955,-75.2827,-6.38817,last minus first,,,,17.58677,clear + likely
+post-sample,-52.97554,-82.76933,-24.93547,published to 2003,47.0,0.58452,-0.30966,,large stocks
+years 1-5,-44.65524,-74.38947,-10.50458,published to 2003,47.0,0.58452,-0.26102,,large stocks
+after year 5,-75.95817,-99.06062,-49.98559,published to 2003,47.0,0.58452,-0.44399,,large stocks
+post-sample,-63.09049,-85.04517,-37.07647,published 2004-2008,74.0,0.47384,-0.29895,,large stocks
+years 1-5,-70.42139,-113.8278,-17.11774,published 2004-2008,74.0,0.47384,-0.33369,,large stocks
+after year 5,-54.96653,-95.26602,0.23592,published 2004-2008,74.0,0.47384,-0.26046,,large stocks
+post-sample,-51.72182,-92.71215,-12.43522,published 2009 on,41.0,0.42146,-0.21799,,large stocks
+years 1-5,-31.45038,-61.61782,0.61902,published 2009 on,41.0,0.42146,-0.13255,,large stocks
+after year 5,-61.39078,-120.80439,3.65369,published 2009 on,41.0,0.42146,-0.25874,,large stocks
+post-sample,1.25372,-46.98143,51.16608,last minus first,,,,24.8951,large stocks
+years 1-5,13.20486,-33.9961,58.38022,last minus first,,,,23.80896,large stocks
+post-sample,-60.20717,-97.63049,-19.33364,published to 2003,44.0,0.56414,-0.33965,,value-weighted
+years 1-5,-60.0311,-102.98747,-13.27865,published to 2003,44.0,0.56414,-0.33866,,value-weighted
+after year 5,-88.62875,-114.09711,-60.6303,published to 2003,44.0,0.56414,-0.49999,,value-weighted
+post-sample,-87.59419,-111.66419,-49.7749,published 2004-2008,72.0,0.4734,-0.41467,,value-weighted
+years 1-5,-91.11071,-130.41633,-45.28667,published 2004-2008,72.0,0.4734,-0.43132,,value-weighted
+after year 5,-72.62965,-113.58002,-20.0315,published 2004-2008,72.0,0.4734,-0.34383,,value-weighted
+post-sample,-22.9817,-62.78125,25.46881,published 2009 on,39.0,0.37444,-0.08605,,value-weighted
+years 1-5,-64.93451,-100.04317,-32.36522,published 2009 on,39.0,0.37444,-0.24314,,value-weighted
+after year 5,-59.26853,-103.82046,-7.70029,published 2009 on,39.0,0.37444,-0.22193,,value-weighted
+post-sample,37.22547,-21.13238,100.75382,last minus first,,,,30.00001,value-weighted
+years 1-5,-4.90341,-65.04725,50.0406,last minus first,,,,29.36789,value-weighted

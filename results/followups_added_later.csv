@@ -1,0 +1,71 @@
+quantity,estimate,ci_low,ci_high,signals,se,test,sample
+post-sample,-33.98639,-52.58255,-11.7361,164.0,,by calendar period,main
+to 2003,-4.66734,-40.64478,33.01866,42.0,,by calendar period,main
+2004-2008,-49.75212,-78.95344,-6.39451,105.0,,by calendar period,main
+2009-2013,-69.88906,-106.26266,-44.67028,147.0,,by calendar period,main
+2014-2019,-76.74336,-95.05847,-54.60967,162.0,,by calendar period,main
+2020-2025,-46.98107,-88.66685,3.5471,162.0,,by calendar period,main
+2014-2025 half-half minus 2004-2013 half-half,-2.04162,-34.92364,32.87835,,17.23706,by calendar period,main
+"unpublished, to 2003",-7.9374,-44.16293,25.68984,102.0,,step after 2003,main
+"unpublished, after 2003",-56.20063,-71.27412,-36.9689,117.0,,step after 2003,main
+"published, to 2003",-2.82501,-39.78298,35.73026,42.0,,step after 2003,main
+"published, after 2003",-61.67044,-77.1094,-41.10706,164.0,,step after 2003,main
+step for unpublished,-48.26323,-87.25913,-3.39622,,21.33825,step after 2003,main
+step for published,-58.84543,-99.48554,-18.14727,,20.87473,step after 2003,main
+extra step for published,-10.5822,-52.72461,25.22922,,19.89626,step after 2003,main
+post-sample,-34.05349,-52.07108,-13.24345,208.0,,by calendar period,clear + likely
+to 2003,-2.05146,-42.27481,39.72623,64.0,,by calendar period,clear + likely
+2004-2008,-49.39534,-78.20627,-8.45827,136.0,,by calendar period,clear + likely
+2009-2013,-67.70462,-103.2197,-44.25861,185.0,,by calendar period,clear + likely
+2014-2019,-74.46553,-93.61721,-52.12267,204.0,,by calendar period,clear + likely
+2020-2025,-44.7393,-84.82924,-2.66742,204.0,,by calendar period,clear + likely
+2014-2025 half-half minus 2004-2013 half-half,-1.05243,-33.14925,30.84681,,16.21592,by calendar period,clear + likely
+"unpublished, to 2003",-12.83088,-47.83499,18.38845,133.0,,step after 2003,clear + likely
+"unpublished, after 2003",-55.45538,-69.88591,-38.16905,138.0,,step after 2003,clear + likely
+"published, to 2003",-0.30926,-41.70717,42.207,64.0,,step after 2003,clear + likely
+"published, after 2003",-59.52326,-74.46299,-40.89112,208.0,,step after 2003,clear + likely
+step for unpublished,-42.6245,-79.00433,-0.75891,,20.15243,step after 2003,clear + likely
+step for published,-59.214,-103.03803,-15.23406,,22.58058,step after 2003,clear + likely
+extra step for published,-16.5895,-58.5657,20.65929,,20.15054,step after 2003,clear + likely
+post-sample,-39.59543,-63.64748,-11.60662,162.0,,by calendar period,large stocks
+to 2003,-8.83598,-78.94085,53.7317,42.0,,by calendar period,large stocks
+2004-2008,-48.24399,-93.58568,15.55771,104.0,,by calendar period,large stocks
+2009-2013,-84.39489,-153.11259,-45.82336,144.0,,by calendar period,large stocks
+2014-2019,-75.1488,-102.51575,-46.64198,160.0,,by calendar period,large stocks
+2020-2025,-53.88949,-126.84426,29.00743,160.0,,by calendar period,large stocks
+2014-2025 half-half minus 2004-2013 half-half,1.8003,-51.50044,58.73883,,27.98679,by calendar period,large stocks
+"unpublished, to 2003",-9.92461,-63.25906,37.56079,101.0,,step after 2003,large stocks
+"unpublished, after 2003",-65.01584,-84.60856,-43.34298,115.0,,step after 2003,large stocks
+"published, to 2003",-6.80161,-79.46292,57.85592,42.0,,step after 2003,large stocks
+"published, after 2003",-66.34591,-91.2907,-35.12579,162.0,,step after 2003,large stocks
+step for unpublished,-55.09122,-111.51269,8.70125,,30.91486,step after 2003,large stocks
+step for published,-59.5443,-131.20854,22.10767,,39.32504,step after 2003,large stocks
+extra step for published,-4.45308,-50.13052,44.62013,,24.10815,step after 2003,large stocks
+post-sample,-42.13333,-72.08087,-7.90905,154.0,,by calendar period,value-weighted
+to 2003,-24.09157,-103.83429,45.61584,39.0,,by calendar period,value-weighted
+2004-2008,-46.20538,-96.10913,35.15865,98.0,,by calendar period,value-weighted
+2009-2013,-103.60439,-172.3777,-62.47415,139.0,,by calendar period,value-weighted
+2014-2019,-84.97756,-110.53396,-58.43076,152.0,,by calendar period,value-weighted
+2020-2025,-66.58747,-135.16217,10.37997,152.0,,by calendar period,value-weighted
+2014-2025 half-half minus 2004-2013 half-half,-0.87762,-55.60781,55.57104,,28.07889,by calendar period,value-weighted
+"unpublished, to 2003",-8.86445,-70.44353,48.03406,95.0,,step after 2003,value-weighted
+"unpublished, after 2003",-70.50846,-95.45004,-38.24153,110.0,,step after 2003,value-weighted
+"published, to 2003",-22.36539,-103.86216,50.17319,39.0,,step after 2003,value-weighted
+"published, after 2003",-77.85834,-101.66457,-49.13402,154.0,,step after 2003,value-weighted
+step for unpublished,-61.64401,-128.61582,13.54588,,36.38356,step after 2003,value-weighted
+step for published,-55.49295,-133.33872,31.42508,,42.17276,step after 2003,value-weighted
+extra step for published,6.15106,-52.74609,65.40412,,29.70162,step after 2003,value-weighted
+post-sample,-48.1532,-62.14009,-32.44617,158.0,,by calendar period,main without 1998-2002
+to 2003,-8.25442,-44.86381,37.25176,42.0,,by calendar period,main without 1998-2002
+2004-2008,-47.94144,-79.89773,-0.55165,105.0,,by calendar period,main without 1998-2002
+2009-2013,-69.48839,-109.78261,-42.04735,147.0,,by calendar period,main without 1998-2002
+2014-2019,-76.47426,-96.3096,-51.98961,162.0,,by calendar period,main without 1998-2002
+2020-2025,-44.16008,-90.10372,10.40819,162.0,,by calendar period,main without 1998-2002
+2014-2025 half-half minus 2004-2013 half-half,-1.60225,-37.90175,37.13586,,18.89889,by calendar period,main without 1998-2002
+"unpublished, to 2003",-40.21449,-63.17334,-13.57448,96.0,,step after 2003,main without 1998-2002
+"unpublished, after 2003",-51.97267,-68.06037,-31.51805,117.0,,step after 2003,main without 1998-2002
+"published, to 2003",-8.16351,-44.95359,37.97044,42.0,,step after 2003,main without 1998-2002
+"published, after 2003",-60.73517,-77.87311,-38.8818,164.0,,step after 2003,main without 1998-2002
+step for unpublished,-11.75819,-41.46226,17.92176,,15.20975,step after 2003,main without 1998-2002
+step for published,-52.57167,-99.83556,-12.70039,,22.2544,step after 2003,main without 1998-2002
+extra step for published,-40.81348,-94.20487,4.61896,,24.85022,step after 2003,main without 1998-2002

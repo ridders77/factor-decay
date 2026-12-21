@@ -23,6 +23,7 @@ def headline(p: Panel, w: np.ndarray) -> pd.DataFrame:
     for c, name in enumerate(["post-sample", "post-publication"]):
         rows.append(_row(f"{name} change, %/month", b[c], bw[:, c]))
         rows.append(_row(f"{name} change, % of in-sample", 100 * b[c] / m, 100 * bw[:, c] / mw))
+    rows.append(_row("post-publication minus post-sample, % of in-sample", 100 * (b[1] - b[0]) / m, 100 * (bw[:, 1] - bw[:, 0]) / mw))
     return pd.DataFrame(rows).assign(signals=r.shape[1])
 
 
@@ -191,3 +192,49 @@ def survivors(p: Panel, q: float = 0.10) -> pd.DataFrame:
     one_sided = np.where(out["t"] > 0, stats.p_normal(out["t"]) / 2, 1 - stats.p_normal(out["t"]) / 2)
     out["survives_fdr"] = stats.benjamini_hochberg(one_sided, q)
     return out.sort_values("t", ascending=False)
+
+
+# ------------------------------------------------ follow-ups, added after seeing H1 to H3
+
+
+def _decay_by_label(p: Panel, lab: np.ndarray, names: list[str], w: np.ndarray, contrasts: dict) -> pd.DataFrame:
+    """Decay (% of in-sample mean) for each label 1..n, plus named differences between labels."""
+    r = p.ret.to_numpy()
+    b, bw = stats.fe_group_coefs(r, lab, len(names) + 1)[0], stats.fe_group_coefs(r, lab, len(names) + 1, w)
+    m, mw = stats.mean_in_sample(r, lab)[0], stats.mean_in_sample(r, lab, w)
+    pct, pctw = 100 * b / m, 100 * bw / mw[:, None]
+    rows = [_row(n, pct[i], pctw[:, i], signals=int((lab == i + 1).any(0).sum())) for i, n in enumerate(names)]
+    for n, c in contrasts.items():
+        d = pctw @ np.array(c, float)
+        rows.append(_row(n, pct @ np.array(c, float), d, se=np.nanstd(d)))
+    return pd.DataFrame(rows)
+
+
+def without_years(p: Panel, first: int, last: int) -> Panel:
+    """Blank a range of calendar years, e.g. the dot-com boom and bust."""
+    ret = p.ret.copy()
+    ret.loc[(p.year >= first) & (p.year <= last)] = np.nan
+    return Panel(ret, p.doc, p.n_stocks)
+
+
+def by_calendar_period(p: Panel, w: np.ndarray) -> pd.DataFrame:
+    """Post-publication decay in successive calendar periods."""
+    lab = periods(p)
+    starts = [0, 2004, 2009, 2014, 2020]
+    era = np.searchsorted(starts, p.year, side="right") - 1
+    lb = np.where(lab == 2, 2 + era[:, None], lab)
+    names = ["post-sample", "to 2003", "2004-2008", "2009-2013", "2014-2019", "2020-2025"]
+    return _decay_by_label(p, lb, names, w, {"2014-2025 half-half minus 2004-2013 half-half": [0, 0, -.5, -.5, .5, .5]})
+
+
+def step_by_status(p: Panel, w: np.ndarray, last_old_year: int = 2003) -> pd.DataFrame:
+    """Did returns step down after 2003 only for published signals, or for unpublished ones too?
+
+    Both groups are out of sample, so selection bias is not what separates them.
+    """
+    lab, new = periods(p), p.year[:, None] > last_old_year
+    lb = np.select([lab <= 0, (lab == 1) & ~new, (lab == 1) & new, (lab == 2) & ~new], [lab, 1, 2, 3], 4)
+    names = [f"unpublished, to {last_old_year}", f"unpublished, after {last_old_year}",
+             f"published, to {last_old_year}", f"published, after {last_old_year}"]
+    return _decay_by_label(p, lb, names, w, {"step for unpublished": [-1, 1, 0, 0], "step for published": [0, 0, -1, 1],
+                                             "extra step for published": [1, -1, -1, 1]})
