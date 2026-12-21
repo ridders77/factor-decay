@@ -1,0 +1,474 @@
+signal,authors,published,data,months,last_month,in_sample_mean,post_mean,t,survives_fdr,sample
+DivYieldST,Litzenberger and Ramaswamy,1979,Accounting,552,2025-12-31,0.5609,0.6269,9.3091,True,main
+AnnouncementReturn,"Chan, Jegadeesh and Lakonishok",1996,Price,348,2025-12-31,1.1376,0.8025,7.2076,True,main
+AnalystRevision,"Hawkins, Chamberlin, Daniel",1984,Analyst,492,2025-12-31,0.9607,0.5294,6.0006,True,main
+SmileSlope,Yan,2011,Options,133,2023-01-31,1.8252,0.848,4.5361,True,main
+EarningsSurprise,"Foster, Olsen and Shevlin",1984,Accounting,492,2025-12-31,1.1551,0.4121,4.3046,True,main
+STreversal,Jegadeesh,1990,Price,420,2025-12-31,2.9629,1.4983,4.1549,True,main
+dCPVolSpread,"An, Ang, Bali, Cakici",2014,Options,97,2023-01-31,1.3589,0.6926,3.9102,True,main
+ExchSwitch,Dharan and Ikenberry,1995,Event,360,2025-12-31,0.4599,0.7706,3.7691,True,main
+EarningsStreak,Loh and Warachka,2012,Accounting,156,2025-12-31,1.088,0.6664,3.6563,True,main
+REV6,"Chan, Jegadeesh and Lakonishok",1996,Analyst,348,2025-12-31,1.1329,0.5403,3.4723,True,main
+CPVolSpread,Bali and Hovakimian,2009,Options,157,2023-01-31,0.9763,0.4672,3.4565,True,main
+IndRetBig,Hou,2007,Price,216,2025-12-31,2.332,0.8087,3.2264,True,main
+Tax,Lev and Nissim,2004,Accounting,252,2025-12-31,0.4347,0.3129,3.1554,True,main
+BM,Stattman,1980,Accounting,540,2025-12-31,1.1559,0.6727,3.0724,True,main
+Mom6m,Jegadeesh and Titman,1993,Price,384,2025-12-31,0.9744,1.0925,3.0694,True,main
+ChangeInRecommendation,Jegadeesh et al.,2004,Analyst,252,2025-12-31,1.0286,0.2581,3.0611,True,main
+roaq,"Balakrishnan, Bartov and Faurel",2010,Accounting,180,2025-12-31,1.5714,1.3483,3.0133,True,main
+XFIN,"Bradshaw, Richardson, Sloan",2006,Accounting,228,2025-12-31,1.0698,1.2303,2.9773,True,main
+ShareIss5Y,Daniel and Titman,2006,Accounting,228,2025-12-31,0.5107,0.8707,2.9763,True,main
+BMdec,Fama and French,1992,Accounting,396,2025-12-31,0.9579,0.5927,2.9702,True,main
+dVolCall,"An, Ang, Bali, Cakici",2014,Options,97,2023-01-31,0.89,0.5924,2.9068,True,main
+ChTax,Thomas and Zhang,2011,Accounting,168,2025-12-31,1.0514,0.4259,2.7844,True,main
+NetDebtFinance,"Bradshaw, Richardson, Sloan",2006,Accounting,228,2025-12-31,0.7301,0.4077,2.7736,True,main
+cfp,"Desai, Rajgopal, Venkatachalam",2004,Accounting,252,2025-12-31,0.3317,0.974,2.6675,True,main
+DivOmit,"Michaely, Thaler and Womack",1995,Event,359,2025-12-31,0.5216,0.8624,2.6455,True,main
+RDIPO,"Gou, Lev and Shi",2006,Event,228,2025-12-31,0.8505,0.8345,2.6028,True,main
+GP,Novy-Marx,2013,Accounting,144,2025-12-31,0.3035,0.894,2.5895,True,main
+OrderBacklogChg,Baik and Ahn,2007,Accounting,216,2025-12-31,0.3629,0.6428,2.5891,True,main
+MS,Mohanram,2005,Accounting,240,2025-12-31,1.1452,0.5861,2.5671,True,main
+OScore,Dichev,1998,Accounting,324,2025-12-31,1.0329,0.9804,2.5478,True,main
+IndIPO,Ritter,1991,Event,408,2025-12-31,0.6397,0.4748,2.5202,True,main
+FirmAgeMom,Zhang,2006,Price,228,2025-12-31,2.2213,0.8229,2.5049,True,main
+ShareIss1Y,Pontiff and Woodgate,2008,Accounting,204,2025-12-31,0.6857,0.9383,2.5028,True,main
+RIO_Volatility,Nagel,2005,13F,240,2025-12-31,0.9967,0.7641,2.4863,True,main
+NetEquityFinance,"Bradshaw, Richardson, Sloan",2006,Accounting,228,2025-12-31,0.6783,0.9498,2.472,True,main
+RevenueSurprise,Jegadeesh and Livnat,2006,Accounting,228,2025-12-31,0.7342,0.3729,2.3294,True,main
+CustomerMomentum,Cohen and Frazzini,2008,Other,204,2025-12-31,1.0924,0.507,2.2936,True,main
+retConglomerate,Cohen and Lou,2012,Price,156,2025-12-31,1.3583,0.4943,2.2204,True,main
+MomVol,Lee and Swaminathan,2000,Price,300,2025-12-31,1.6288,1.2928,2.2136,True,main
+NetPayoutYield,Boudoukh et al.,2007,Accounting,216,2025-12-31,0.6711,0.7216,2.172,True,main
+DolVol,"Brennan, Chordia, Subra",1998,Trading,324,2025-12-31,0.7815,0.3789,2.1009,True,main
+CompEquIss,Daniel and Titman,2006,Accounting,228,2025-12-31,0.2441,0.3082,2.0112,True,main
+IndMom,Grinblatt and Moskowitz,1999,Price,312,2025-12-31,0.2507,0.3512,1.9844,True,main
+Mom12m,Jegadeesh and Titman,1993,Price,384,2025-12-31,1.2758,0.8966,1.9706,True,main
+MomSeason16YrPlus,Heston and Sadka,2008,Price,204,2025-12-31,0.6126,0.3567,1.9166,True,main
+InvestPPEInv,"Lyandres, Sun and Zhang",2008,Accounting,204,2025-12-31,0.8015,0.1908,1.883,False,main
+PctTotAcc,"Hafzalla, Lundholm, Van Winkle",2011,Accounting,168,2025-12-31,0.5068,0.3124,1.805,False,main
+DelFINL,Richardson et al.,2005,Accounting,240,2025-12-31,0.7124,0.1735,1.7954,False,main
+EarningsConsistency,Alwathainani,2009,Accounting,192,2025-12-31,0.2032,0.3368,1.7876,False,main
+DivSeason,Hartzmark and Salomon,2013,Event,144,2025-12-31,0.3292,0.0684,1.7212,False,main
+AssetGrowth,"Cooper, Gulen and Schill",2008,Accounting,204,2025-12-31,1.5103,0.4864,1.6828,False,main
+EBM,"Penman, Richardson and Tuna",2007,Accounting,216,2025-12-31,0.3004,0.2084,1.6611,False,main
+sfe,"Elgers, Lo and Pfeiffer",2001,Analyst,288,2025-12-31,0.8177,0.7424,1.6593,False,main
+AccrualsBM,Bartov and Kim,2004,Accounting,252,2025-12-31,1.4789,0.7209,1.6508,False,main
+ChInvIA,Abarbanell and Bushee,1998,Accounting,324,2025-12-31,0.4918,0.205,1.6376,False,main
+InvGrowth,Belo and Lin,2012,Accounting,156,2025-12-31,0.8526,0.3568,1.6317,False,main
+grcapx,Anderson and Garcia-Feijoo,2006,Accounting,228,2025-12-31,0.512,0.2055,1.6216,False,main
+EP,Basu,1977,Accounting,576,2025-12-31,0.3668,0.2161,1.5847,False,main
+LRreversal,De Bondt and Thaler,1985,Price,480,2025-12-31,0.8026,0.4565,1.5242,False,main
+DelBreadth,"Chen, Hong and Stein",2002,13F,276,2025-12-31,0.6882,0.3187,1.5154,False,main
+DelLTI,Richardson et al.,2005,Accounting,240,2025-12-31,0.1621,0.1099,1.5118,False,main
+RIO_Disp,Nagel,2005,13F,240,2025-12-31,0.5999,0.3211,1.4892,False,main
+ChInv,Thomas and Zhang,2002,Accounting,276,2025-12-31,0.7615,0.1973,1.4631,False,main
+EarnSupBig,Hou,2007,Accounting,216,2025-12-31,0.3538,0.3531,1.4421,False,main
+Mom12mOffSeason,Heston and Sadka,2008,Price,204,2025-12-31,1.2924,0.9428,1.4318,False,main
+DivInit,"Michaely, Thaler and Womack",1995,Event,360,2025-12-31,0.5682,0.2782,1.4269,False,main
+ChEQ,Lockwood and Prombutr,2010,Accounting,180,2025-12-31,0.566,0.3338,1.4059,False,main
+ResidualMomentum,"Blitz, Huij and Martens",2011,Price,168,2025-12-31,0.9879,0.3027,1.3801,False,main
+FEPS,"Cen, Wei, and Zhang",2006,Analyst,228,2025-12-31,1.4837,0.5382,1.3738,False,main
+AM,Fama and French,1992,Accounting,396,2025-12-31,0.6342,0.4504,1.3503,False,main
+IntanSP,Daniel and Titman,2006,Accounting,228,2025-12-31,0.6701,0.4763,1.3336,False,main
+CoskewACX,"Ang, Chen and Xing",2006,Price,228,2025-12-31,0.2929,0.3058,1.3275,False,main
+ChForecastAccrual,Barth and Hutton,2004,Analyst,252,2025-12-31,0.3676,0.0991,1.2531,False,main
+CredRatDG,Dichev and Piotroski,2001,Analyst,288,2025-12-31,0.5142,0.2762,1.2277,False,main
+MomOffSeason06YrPlus,Heston and Sadka,2008,Price,204,2025-12-31,0.61,0.3176,1.216,False,main
+ReturnSkew,"Bali, Engle and Murray",2015,Price,120,2025-12-31,0.4349,0.2766,1.2124,False,main
+CBOperProf,Ball et al.,2016,Accounting,108,2025-12-31,0.4784,0.5359,1.2012,False,main
+BetaTailRisk,Kelly and Jiang,2014,Price,132,2025-12-31,0.4581,0.3781,1.1943,False,main
+Mom6mJunk,Avramov et al,2007,Price,216,2025-12-31,2.0481,0.5452,1.1761,False,main
+DelEqu,Richardson et al.,2005,Accounting,240,2025-12-31,0.4775,0.2534,1.169,False,main
+CF,"Lakonishok, Shleifer, Vishny",1994,Accounting,372,2025-12-31,0.82,0.3386,1.1544,False,main
+TrendFactor,"Han, Zhou, Zhu",2016,Price,108,2025-12-31,1.7425,0.4211,1.1412,False,main
+ConvDebt,Valta,2016,Accounting,108,2025-12-31,0.3793,0.2176,1.1218,False,main
+OrgCap,Eisfeldt and Papanikolaou,2013,Accounting,144,2025-12-31,0.3893,0.2592,1.1188,False,main
+RDAbility,"Cohen, Diether and Malloy",2013,Accounting,144,2025-12-31,0.2974,0.3424,1.1176,False,main
+Price,Blume and Husic,1973,Price,624,2025-12-31,1.468,0.3541,1.0678,False,main
+ReturnSkew3F,"Bali, Engle and Murray",2015,Price,120,2025-12-31,0.3044,0.2087,1.0557,False,main
+dNoa,"Hirshleifer, Hou, Teoh, Zhang",2004,Accounting,252,2025-12-31,1.0631,0.1385,1.0368,False,main
+PayoutYield,Boudoukh et al.,2007,Accounting,216,2025-12-31,0.6659,0.2585,1.0351,False,main
+CompositeDebtIssuance,"Lyandres, Sun and Zhang",2008,Accounting,204,2025-12-31,0.3107,0.0953,1.0324,False,main
+IntMom,Novy-Marx,2012,Price,156,2025-12-31,1.264,0.5841,1.0302,False,main
+PS,Piotroski,2000,Accounting,300,2025-12-31,1.0504,0.5554,1.0236,False,main
+ChAssetTurnover,Soliman,2008,Accounting,204,2025-12-31,0.2899,0.0896,0.9812,False,main
+MomOffSeason16YrPlus,Heston and Sadka,2008,Price,204,2025-12-31,0.293,0.1958,0.9636,False,main
+ForecastDispersion,"Diether, Malloy and Scherbina",2002,Analyst,276,2025-12-31,0.715,0.2886,0.9291,False,main
+EarningsForecastDisparity,Da and Warachka,2011,Analyst,168,2025-12-31,0.655,0.2103,0.9246,False,main
+RIO_Turnover,Nagel,2005,13F,240,2025-12-31,0.6518,0.234,0.9201,False,main
+Leverage,Bhandari,1988,Accounting,444,2025-12-31,0.3623,0.2775,0.8676,False,main
+Frontier,Nguyen and Swanson,2009,Accounting,192,2025-12-31,2.0806,0.4368,0.8496,False,main
+Investment,"Titman, Wei and Xie",2004,Accounting,252,2025-12-31,0.2437,0.1688,0.8493,False,main
+Accruals,Sloan,1996,Accounting,348,2025-12-31,0.6867,0.0928,0.8087,False,main
+Recomm_ShortInterest,"Drake, Rees and Swanson",2011,Analyst,168,2025-12-31,0.8334,0.3689,0.8047,False,main
+ExclExp,"Doyle, Lundholm and Soliman",2003,Analyst,264,2025-12-31,0.2519,0.0803,0.7866,False,main
+ChNWC,Soliman,2008,Accounting,204,2025-12-31,0.1521,0.0577,0.7641,False,main
+EntMult,Loughran and Wellman,2011,Accounting,168,2025-12-31,0.8487,0.236,0.6524,False,main
+IntanCFP,Daniel and Titman,2006,Accounting,228,2025-12-31,0.5097,0.1635,0.5973,False,main
+CitationsRD,"Hirschleifer, Hsu and Li",2013,Other,144,2025-12-31,0.2062,0.1475,0.5876,False,main
+NetDebtPrice,"Penman, Richardson and Tuna",2007,Accounting,216,2025-12-31,0.5194,0.2333,0.566,False,main
+DelCOL,Richardson et al.,2005,Accounting,240,2025-12-31,0.3509,0.0693,0.5556,False,main
+RIVolSpread,Bali and Hovakimian,2009,Options,157,2023-01-31,1.0461,0.1562,0.5539,False,main
+IdioVol3F,Ang et al.,2006,Price,228,2025-12-31,0.9545,0.244,0.5425,False,main
+MomOffSeason,Heston and Sadka,2008,Price,204,2025-12-31,1.2844,0.2776,0.5358,False,main
+grcapx3y,Anderson and Garcia-Feijoo,2006,Accounting,228,2025-12-31,0.5964,0.0779,0.5354,False,main
+RIO_MB,Nagel,2005,13F,240,2025-12-31,0.8781,0.0948,0.5276,False,main
+IntanEP,Daniel and Titman,2006,Accounting,228,2025-12-31,0.4137,0.1141,0.5237,False,main
+CashProd,Chandrashekar and Rao,2009,Accounting,192,2025-12-31,0.5309,0.1569,0.5224,False,main
+zerotrade6M,Liu,2006,Trading,228,2025-12-31,0.611,0.2105,0.5178,False,main
+RD,"Chan, Lakonishok and Sougiannis",2001,Accounting,288,2025-12-31,1.0146,0.2015,0.5162,False,main
+zerotrade1M,Liu,2006,Trading,228,2025-12-31,0.6217,0.2005,0.5147,False,main
+DelCOA,Richardson et al.,2005,Accounting,240,2025-12-31,0.5316,0.0739,0.5116,False,main
+Illiquidity,Amihud,2002,Trading,276,2025-12-31,0.3881,0.0457,0.4869,False,main
+ShareVol,"Datar, Naik and Radcliffe",1998,Trading,324,2025-12-31,0.7573,0.0799,0.4369,False,main
+MomSeasonShort,Heston and Sadka,2008,Price,204,2025-12-31,1.3472,0.1094,0.3902,False,main
+betaVIX,Ang et al.,2006,Price,228,2025-12-31,1.0841,0.0957,0.3842,False,main
+IdioVolAHT,"Ali, Hwang, and Trombley",2003,Price,264,2025-12-31,0.9004,0.1585,0.3812,False,main
+tang,Hahn and Lee,2009,Accounting,192,2025-12-31,0.6931,0.133,0.3749,False,main
+MeanRankRevGrowth,"Lakonishok, Shleifer, Vishny",1994,Accounting,372,2025-12-31,0.548,0.0349,0.325,False,main
+Size,Banz,1981,Price,528,2025-12-31,0.5208,0.048,0.3139,False,main
+zerotrade12M,Liu,2006,Trading,228,2025-12-31,0.6264,0.1261,0.3136,False,main
+hire,"Bazdresch, Belo and Lin",2014,Other,132,2025-12-31,0.5068,0.0853,0.3087,False,main
+IntanBM,Daniel and Titman,2006,Accounting,228,2025-12-31,0.3943,0.0808,0.3056,False,main
+Cash,Palazzo,2012,Accounting,156,2025-12-31,0.6887,0.1525,0.244,False,main
+MaxRet,"Bali, Cakici, and Whitelaw",2011,Price,168,2025-12-31,0.8529,0.1041,0.2259,False,main
+DelNetFin,Richardson et al.,2005,Accounting,240,2025-12-31,0.5378,0.0245,0.2006,False,main
+ChNAnalyst,Scherbina,2008,Analyst,204,2025-12-31,0.6155,0.0343,0.1772,False,main
+PctAcc,"Hafzalla, Lundholm, Van Winkle",2011,Accounting,168,2025-12-31,0.4674,0.0207,0.135,False,main
+NOA,Hirshleifer et al.,2004,Accounting,252,2025-12-31,1.095,0.0298,0.1167,False,main
+BetaLiquidityPS,Pastor and Stambaugh,2003,Price,264,2025-12-31,0.3236,0.0216,0.0954,False,main
+GrAdExp,Lou,2014,Accounting,132,2025-12-31,0.3984,0.0158,0.065,False,main
+MomRev,Chan and Ko,2006,Price,228,2025-12-31,1.1725,0.026,0.0543,False,main
+MomSeason11YrPlus,Heston and Sadka,2008,Price,204,2025-12-31,0.7288,0.0104,0.0514,False,main
+BookLeverage,Fama and French,1992,Accounting,396,2025-12-31,0.2522,0.003,0.0107,False,main
+BPEBM,"Penman, Richardson and Tuna",2007,Accounting,216,2025-12-31,0.2219,-0.0004,-0.0024,False,main
+fgr5yrLag,La Porta,1996,Analyst,348,2025-12-31,0.841,-0.0106,-0.0364,False,main
+OptionVolume1,Johnson and So,2012,Options,153,2025-09-30,0.747,-0.0088,-0.0367,False,main
+VolSD,"Chordia, Subra, Anshuman",2001,Trading,288,2025-12-31,0.3861,-0.0188,-0.0823,False,main
+RealizedVol,Ang et al.,2006,Price,228,2025-12-31,0.8397,-0.0654,-0.1302,False,main
+std_turn,"Chordia, Subra, Anshuman",2001,Trading,288,2025-12-31,0.8009,-0.0802,-0.1608,False,main
+MomSeason06YrPlus,Heston and Sadka,2008,Price,204,2025-12-31,0.7326,-0.0443,-0.1633,False,main
+EquityDuration,"Dechow, Sloan and Soliman",2004,Accounting,252,2025-12-31,0.5983,-0.0525,-0.2153,False,main
+TotalAccruals,Richardson et al.,2005,Accounting,240,2025-12-31,0.3036,-0.0438,-0.2298,False,main
+MomSeason,Heston and Sadka,2008,Price,204,2025-12-31,0.821,-0.094,-0.2774,False,main
+ChNNCOA,Soliman,2008,Accounting,204,2025-12-31,0.359,-0.0349,-0.359,False,main
+SurpriseRD,"Eberhart, Maxwell and Siddique",2004,Accounting,252,2025-12-31,0.2885,-0.0412,-0.3945,False,main
+OPLeverage,Novy-Marx,2011,Accounting,168,2025-12-31,0.3578,-0.1548,-0.4535,False,main
+RDcap,Li,2011,Accounting,168,2025-12-31,0.4263,-0.1923,-0.4721,False,main
+RDS,Landsman et al.,2011,Accounting,168,2025-12-31,0.5029,-0.1038,-0.5764,False,main
+AbnormalAccruals,Xie,2001,Accounting,288,2025-12-31,0.5244,-0.104,-0.6982,False,main
+Herf,Hou and Robinson,2006,Other,228,2025-12-31,0.2192,-0.1339,-0.9947,False,main
+PriceDelayRsq,Hou and Moskowitz,2005,Price,236,2025-08-31,0.4884,-0.2306,-1.0052,False,main
+HerfBE,Hou and Robinson,2006,Other,228,2025-12-31,0.2161,-0.2328,-1.3582,False,main
+OrderBacklog,"Rajgopal, Shevlin, Venkatachalam",2003,Accounting,264,2025-12-31,0.501,-0.3514,-1.9287,False,main
+DivYieldST,Litzenberger and Ramaswamy,1979,Accounting,552,2025-12-31,0.4992,0.3948,5.7415,True,large stocks
+AnnouncementReturn,"Chan, Jegadeesh and Lakonishok",1996,Price,348,2025-12-31,0.8535,0.4985,4.7093,True,large stocks
+AnalystRevision,"Hawkins, Chamberlin, Daniel",1984,Analyst,492,2025-12-31,1.0037,0.4443,4.5895,True,large stocks
+SmileSlope,Yan,2011,Options,133,2023-01-31,1.7377,0.6187,3.4238,True,large stocks
+ExchSwitch,Dharan and Ikenberry,1995,Event,360,2025-12-31,0.2787,0.5913,3.1157,True,large stocks
+Mom6m,Jegadeesh and Titman,1993,Price,384,2025-12-31,1.1423,1.0792,3.1117,True,large stocks
+CPVolSpread,Bali and Hovakimian,2009,Options,157,2023-01-31,0.9948,0.3729,3.0479,True,large stocks
+GP,Novy-Marx,2013,Accounting,144,2025-12-31,0.3053,0.9103,2.9404,True,large stocks
+dVolCall,"An, Ang, Bali, Cakici",2014,Options,97,2023-01-31,0.7214,0.596,2.8928,True,large stocks
+BM,Stattman,1980,Accounting,540,2025-12-31,0.9865,0.6214,2.8518,True,large stocks
+RDIPO,"Gou, Lev and Shi",2006,Event,228,2025-12-31,0.4196,0.5945,2.7321,True,large stocks
+Tax,Lev and Nissim,2004,Accounting,252,2025-12-31,0.3455,0.294,2.647,True,large stocks
+MomSeason16YrPlus,Heston and Sadka,2008,Price,204,2025-12-31,0.383,0.3632,2.591,True,large stocks
+ShareIss5Y,Daniel and Titman,2006,Accounting,228,2025-12-31,0.5234,0.3615,2.381,True,large stocks
+CoskewACX,"Ang, Chen and Xing",2006,Price,228,2025-12-31,0.2103,0.3998,2.3614,True,large stocks
+IndRetBig,Hou,2007,Price,216,2025-12-31,2.0857,0.6038,2.3608,True,large stocks
+CustomerMomentum,Cohen and Frazzini,2008,Other,204,2025-12-31,1.1278,0.5234,2.2438,False,large stocks
+RIO_Volatility,Nagel,2005,13F,240,2025-12-31,0.9057,0.705,2.2236,False,large stocks
+grcapx3y,Anderson and Garcia-Feijoo,2006,Accounting,228,2025-12-31,0.3382,0.2815,2.2075,False,large stocks
+EarningsStreak,Loh and Warachka,2012,Accounting,156,2025-12-31,0.8236,0.3895,2.202,False,large stocks
+dCPVolSpread,"An, Ang, Bali, Cakici",2014,Options,97,2023-01-31,1.2514,0.3735,2.1981,False,large stocks
+IndIPO,Ritter,1991,Event,408,2025-12-31,0.0562,0.4745,2.1573,False,large stocks
+grcapx,Anderson and Garcia-Feijoo,2006,Accounting,228,2025-12-31,0.3308,0.2528,2.0449,False,large stocks
+FirmAgeMom,Zhang,2006,Price,228,2025-12-31,2.4702,0.7326,2.0448,False,large stocks
+AssetGrowth,"Cooper, Gulen and Schill",2008,Accounting,204,2025-12-31,0.9099,0.4577,1.867,False,large stocks
+MS,Mohanram,2005,Accounting,240,2025-12-31,0.8024,0.3856,1.8631,False,large stocks
+Mom12m,Jegadeesh and Titman,1993,Price,384,2025-12-31,1.4888,0.6916,1.7835,False,large stocks
+ChTax,Thomas and Zhang,2011,Accounting,168,2025-12-31,0.4993,0.2888,1.7684,False,large stocks
+sfe,"Elgers, Lo and Pfeiffer",2001,Analyst,288,2025-12-31,1.1218,0.6378,1.7377,False,large stocks
+ChangeInRecommendation,Jegadeesh et al.,2004,Analyst,252,2025-12-31,0.7845,0.1306,1.6464,False,large stocks
+TotalAccruals,Richardson et al.,2005,Accounting,240,2025-12-31,0.2533,0.158,1.6421,False,large stocks
+MomOffSeason06YrPlus,Heston and Sadka,2008,Price,204,2025-12-31,0.3438,0.2608,1.6397,False,large stocks
+CompEquIss,Daniel and Titman,2006,Accounting,228,2025-12-31,0.2757,0.3223,1.635,False,large stocks
+EP,Basu,1977,Accounting,576,2025-12-31,0.2849,0.2692,1.5826,False,large stocks
+ChInvIA,Abarbanell and Bushee,1998,Accounting,324,2025-12-31,0.2682,0.1529,1.5736,False,large stocks
+OPLeverage,Novy-Marx,2011,Accounting,168,2025-12-31,0.2473,0.3377,1.5353,False,large stocks
+DelBreadth,"Chen, Hong and Stein",2002,13F,276,2025-12-31,0.6873,0.3187,1.5154,False,large stocks
+ChNNCOA,Soliman,2008,Accounting,204,2025-12-31,0.2634,0.1359,1.5136,False,large stocks
+LRreversal,De Bondt and Thaler,1985,Price,480,2025-12-31,0.3523,0.2864,1.4971,False,large stocks
+DelLTI,Richardson et al.,2005,Accounting,240,2025-12-31,0.0752,0.1147,1.4921,False,large stocks
+REV6,"Chan, Jegadeesh and Lakonishok",1996,Analyst,348,2025-12-31,0.8548,0.2652,1.486,False,large stocks
+std_turn,"Chordia, Subra, Anshuman",2001,Trading,288,2025-12-31,1.1589,0.4765,1.4391,False,large stocks
+BetaTailRisk,Kelly and Jiang,2014,Price,132,2025-12-31,0.4645,0.4831,1.4272,False,large stocks
+retConglomerate,Cohen and Lou,2012,Price,156,2025-12-31,1.2496,0.3808,1.4117,False,large stocks
+cfp,"Desai, Rajgopal, Venkatachalam",2004,Accounting,252,2025-12-31,0.4349,0.4353,1.4048,False,large stocks
+DivOmit,"Michaely, Thaler and Womack",1995,Event,357,2025-12-31,0.2104,0.4046,1.4046,False,large stocks
+ShareIss1Y,Pontiff and Woodgate,2008,Accounting,204,2025-12-31,0.6015,0.3498,1.4042,False,large stocks
+NetEquityFinance,"Bradshaw, Richardson, Sloan",2006,Accounting,228,2025-12-31,0.5573,0.3852,1.394,False,large stocks
+ChEQ,Lockwood and Prombutr,2010,Accounting,180,2025-12-31,0.3821,0.2594,1.3927,False,large stocks
+XFIN,"Bradshaw, Richardson, Sloan",2006,Accounting,228,2025-12-31,0.8826,0.4664,1.3608,False,large stocks
+Mom12mOffSeason,Heston and Sadka,2008,Price,204,2025-12-31,1.488,0.6326,1.335,False,large stocks
+DelEqu,Richardson et al.,2005,Accounting,240,2025-12-31,0.3039,0.2162,1.3349,False,large stocks
+EBM,"Penman, Richardson and Tuna",2007,Accounting,216,2025-12-31,0.2608,0.1763,1.2884,False,large stocks
+RIO_Disp,Nagel,2005,13F,240,2025-12-31,0.8152,0.2948,1.2876,False,large stocks
+RIVolSpread,Bali and Hovakimian,2009,Options,157,2023-01-31,0.9544,0.3597,1.2864,False,large stocks
+CBOperProf,Ball et al.,2016,Accounting,108,2025-12-31,0.4111,0.5273,1.2858,False,large stocks
+EarningsConsistency,Alwathainani,2009,Accounting,192,2025-12-31,0.2369,0.1665,1.2209,False,large stocks
+PayoutYield,Boudoukh et al.,2007,Accounting,216,2025-12-31,0.4935,0.2917,1.1989,False,large stocks
+IndMom,Grinblatt and Moskowitz,1999,Price,312,2025-12-31,0.0391,0.2223,1.1834,False,large stocks
+OrgCap,Eisfeldt and Papanikolaou,2013,Accounting,144,2025-12-31,0.3039,0.2102,1.1588,False,large stocks
+EarningsSurprise,"Foster, Olsen and Shevlin",1984,Accounting,492,2025-12-31,0.8713,0.1173,1.1564,False,large stocks
+PctTotAcc,"Hafzalla, Lundholm, Van Winkle",2011,Accounting,168,2025-12-31,0.327,0.18,1.1481,False,large stocks
+TrendFactor,"Han, Zhou, Zhu",2016,Price,108,2025-12-31,1.6626,0.4178,1.1189,False,large stocks
+ExclExp,"Doyle, Lundholm and Soliman",2003,Analyst,264,2025-12-31,0.1407,0.1081,1.1144,False,large stocks
+RevenueSurprise,Jegadeesh and Livnat,2006,Accounting,228,2025-12-31,0.1814,0.1825,1.1026,False,large stocks
+AM,Fama and French,1992,Accounting,396,2025-12-31,0.2604,0.386,1.0873,False,large stocks
+OrderBacklogChg,Baik and Ahn,2007,Accounting,216,2025-12-31,0.3165,0.228,1.0828,False,large stocks
+Leverage,Bhandari,1988,Accounting,444,2025-12-31,0.2042,0.3546,1.062,False,large stocks
+AccrualsBM,Bartov and Kim,2004,Accounting,252,2025-12-31,0.4854,0.4494,1.0405,False,large stocks
+NetDebtFinance,"Bradshaw, Richardson, Sloan",2006,Accounting,228,2025-12-31,0.4132,0.1445,1.0401,False,large stocks
+DivInit,"Michaely, Thaler and Womack",1995,Event,360,2025-12-31,0.5528,0.1679,1.0401,False,large stocks
+MomVol,Lee and Swaminathan,2000,Price,300,2025-12-31,1.3543,0.4841,1.04,False,large stocks
+DelFINL,Richardson et al.,2005,Accounting,240,2025-12-31,0.4326,0.1086,1.0053,False,large stocks
+NetPayoutYield,Boudoukh et al.,2007,Accounting,216,2025-12-31,0.4884,0.3191,0.9928,False,large stocks
+BMdec,Fama and French,1992,Accounting,396,2025-12-31,0.6623,0.2194,0.9841,False,large stocks
+CF,"Lakonishok, Shleifer, Vishny",1994,Accounting,372,2025-12-31,0.8327,0.3567,0.9765,False,large stocks
+ChAssetTurnover,Soliman,2008,Accounting,204,2025-12-31,0.2904,0.0977,0.9686,False,large stocks
+dNoa,"Hirshleifer, Hou, Teoh, Zhang",2004,Accounting,252,2025-12-31,0.7185,0.1088,0.9266,False,large stocks
+RIO_Turnover,Nagel,2005,13F,240,2025-12-31,0.5793,0.2266,0.8909,False,large stocks
+IntanSP,Daniel and Titman,2006,Accounting,228,2025-12-31,0.4013,0.2557,0.8732,False,large stocks
+AbnormalAccruals,Xie,2001,Accounting,288,2025-12-31,0.5254,0.0961,0.8446,False,large stocks
+RD,"Chan, Lakonishok and Sougiannis",2001,Accounting,288,2025-12-31,0.3143,0.2251,0.835,False,large stocks
+Accruals,Sloan,1996,Accounting,348,2025-12-31,0.5518,0.1168,0.8233,False,large stocks
+Mom6mJunk,Avramov et al,2007,Price,216,2025-12-31,1.9043,0.4549,0.8215,False,large stocks
+NOA,Hirshleifer et al.,2004,Accounting,252,2025-12-31,0.8058,0.1818,0.8052,False,large stocks
+FEPS,"Cen, Wei, and Zhang",2006,Analyst,228,2025-12-31,1.2762,0.3326,0.8051,False,large stocks
+EarningsForecastDisparity,Da and Warachka,2011,Analyst,168,2025-12-31,0.5609,0.1836,0.7945,False,large stocks
+RDS,Landsman et al.,2011,Accounting,168,2025-12-31,0.3111,0.1022,0.7917,False,large stocks
+IdioVol3F,Ang et al.,2006,Price,228,2025-12-31,0.3367,0.2694,0.707,False,large stocks
+ForecastDispersion,"Diether, Malloy and Scherbina",2002,Analyst,276,2025-12-31,0.5206,0.1994,0.7052,False,large stocks
+roaq,"Balakrishnan, Bartov and Faurel",2010,Accounting,180,2025-12-31,0.9129,0.2807,0.6892,False,large stocks
+PS,Piotroski,2000,Accounting,300,2025-12-31,1.0455,0.3731,0.6752,False,large stocks
+GrAdExp,Lou,2014,Accounting,132,2025-12-31,0.4826,0.167,0.6522,False,large stocks
+CitationsRD,"Hirschleifer, Hsu and Li",2013,Other,144,2025-12-31,0.1704,0.1624,0.6455,False,large stocks
+MomRev,Chan and Ko,2006,Price,228,2025-12-31,1.2178,0.2775,0.5959,False,large stocks
+EntMult,Loughran and Wellman,2011,Accounting,168,2025-12-31,0.5866,0.2277,0.5958,False,large stocks
+MomOffSeason,Heston and Sadka,2008,Price,204,2025-12-31,1.0832,0.204,0.5646,False,large stocks
+ResidualMomentum,"Blitz, Huij and Martens",2011,Price,168,2025-12-31,0.876,0.104,0.4956,False,large stocks
+betaVIX,Ang et al.,2006,Price,228,2025-12-31,0.7329,0.1188,0.4903,False,large stocks
+IntanCFP,Daniel and Titman,2006,Accounting,228,2025-12-31,0.5113,0.156,0.4892,False,large stocks
+VolSD,"Chordia, Subra, Anshuman",2001,Trading,288,2025-12-31,0.4272,0.1209,0.4871,False,large stocks
+InvestPPEInv,"Lyandres, Sun and Zhang",2008,Accounting,204,2025-12-31,0.4541,0.0602,0.4777,False,large stocks
+MomSeason06YrPlus,Heston and Sadka,2008,Price,204,2025-12-31,0.5049,0.0855,0.4776,False,large stocks
+OScore,Dichev,1998,Accounting,324,2025-12-31,1.7698,0.2127,0.4716,False,large stocks
+Cash,Palazzo,2012,Accounting,156,2025-12-31,0.2595,0.2536,0.4459,False,large stocks
+zerotrade6M,Liu,2006,Trading,228,2025-12-31,0.4141,0.1272,0.4388,False,large stocks
+hire,"Bazdresch, Belo and Lin",2014,Other,132,2025-12-31,0.2537,0.1194,0.4262,False,large stocks
+IntanEP,Daniel and Titman,2006,Accounting,228,2025-12-31,0.4006,0.0941,0.4039,False,large stocks
+zerotrade1M,Liu,2006,Trading,228,2025-12-31,0.4701,0.1022,0.3706,False,large stocks
+RIO_MB,Nagel,2005,13F,240,2025-12-31,0.8336,0.062,0.3425,False,large stocks
+ConvDebt,Valta,2016,Accounting,108,2025-12-31,0.1741,0.0752,0.342,False,large stocks
+RDAbility,"Cohen, Diether and Malloy",2013,Accounting,144,2025-12-31,0.155,0.094,0.3302,False,large stocks
+zerotrade12M,Liu,2006,Trading,228,2025-12-31,0.4238,0.0838,0.2965,False,large stocks
+tang,Hahn and Lee,2009,Accounting,192,2025-12-31,0.2957,0.0934,0.2955,False,large stocks
+IntanBM,Daniel and Titman,2006,Accounting,228,2025-12-31,0.4216,0.0871,0.2639,False,large stocks
+BPEBM,"Penman, Richardson and Tuna",2007,Accounting,216,2025-12-31,0.2079,0.0408,0.2485,False,large stocks
+BetaLiquidityPS,Pastor and Stambaugh,2003,Price,264,2025-12-31,0.1991,0.0552,0.2463,False,large stocks
+DolVol,"Brennan, Chordia, Subra",1998,Trading,324,2025-12-31,0.2622,0.0365,0.2339,False,large stocks
+RealizedVol,Ang et al.,2006,Price,228,2025-12-31,0.1804,0.0951,0.2218,False,large stocks
+fgr5yrLag,La Porta,1996,Analyst,348,2025-12-31,0.7443,0.0609,0.2114,False,large stocks
+CashProd,Chandrashekar and Rao,2009,Accounting,192,2025-12-31,0.203,0.0552,0.1861,False,large stocks
+Investment,"Titman, Wei and Xie",2004,Accounting,252,2025-12-31,0.2613,0.0338,0.1851,False,large stocks
+ChNWC,Soliman,2008,Accounting,204,2025-12-31,0.1055,0.0123,0.1537,False,large stocks
+InvGrowth,Belo and Lin,2012,Accounting,156,2025-12-31,0.4998,0.034,0.1416,False,large stocks
+ChForecastAccrual,Barth and Hutton,2004,Analyst,252,2025-12-31,0.3333,0.0115,0.1376,False,large stocks
+DelNetFin,Richardson et al.,2005,Accounting,240,2025-12-31,0.3378,0.0137,0.1344,False,large stocks
+SurpriseRD,"Eberhart, Maxwell and Siddique",2004,Accounting,252,2025-12-31,0.2384,0.0114,0.1267,False,large stocks
+PctAcc,"Hafzalla, Lundholm, Van Winkle",2011,Accounting,168,2025-12-31,0.4094,0.0166,0.106,False,large stocks
+ReturnSkew,"Bali, Engle and Murray",2015,Price,120,2025-12-31,0.1286,0.0115,0.0784,False,large stocks
+STreversal,Jegadeesh,1990,Price,420,2025-12-31,1.4875,0.0106,0.0405,False,large stocks
+Recomm_ShortInterest,"Drake, Rees and Swanson",2011,Analyst,168,2025-12-31,0.9891,-0.008,-0.0174,False,large stocks
+ReturnSkew3F,"Bali, Engle and Murray",2015,Price,120,2025-12-31,0.0107,-0.0025,-0.0208,False,large stocks
+Illiquidity,Amihud,2002,Trading,276,2025-12-31,0.403,-0.006,-0.0473,False,large stocks
+IntMom,Novy-Marx,2012,Price,156,2025-12-31,0.9357,-0.0306,-0.0532,False,large stocks
+MomSeason11YrPlus,Heston and Sadka,2008,Price,204,2025-12-31,0.3509,-0.0134,-0.0842,False,large stocks
+OptionVolume1,Johnson and So,2012,Options,153,2025-09-30,0.625,-0.0289,-0.1057,False,large stocks
+EarnSupBig,Hou,2007,Accounting,216,2025-12-31,0.3306,-0.0256,-0.1068,False,large stocks
+DivSeason,Hartzmark and Salomon,2013,Event,144,2025-12-31,0.2759,-0.0068,-0.1807,False,large stocks
+CompositeDebtIssuance,"Lyandres, Sun and Zhang",2008,Accounting,204,2025-12-31,0.2034,-0.0188,-0.181,False,large stocks
+ShareVol,"Datar, Naik and Radcliffe",1998,Trading,324,2025-12-31,0.4881,-0.0481,-0.2279,False,large stocks
+ChInv,Thomas and Zhang,2002,Accounting,276,2025-12-31,0.5061,-0.0374,-0.2927,False,large stocks
+DelCOL,Richardson et al.,2005,Accounting,240,2025-12-31,0.1317,-0.0447,-0.303,False,large stocks
+Frontier,Nguyen and Swanson,2009,Accounting,192,2025-12-31,0.3362,-0.1252,-0.3226,False,large stocks
+MomSeason,Heston and Sadka,2008,Price,204,2025-12-31,0.4159,-0.073,-0.3474,False,large stocks
+CredRatDG,Dichev and Piotroski,2001,Analyst,288,2025-12-31,0.1406,-0.0761,-0.3538,False,large stocks
+MomSeasonShort,Heston and Sadka,2008,Price,204,2025-12-31,0.9468,-0.0894,-0.3873,False,large stocks
+IdioVolAHT,"Ali, Hwang, and Trombley",2003,Price,264,2025-12-31,0.0941,-0.1469,-0.4291,False,large stocks
+MaxRet,"Bali, Cakici, and Whitelaw",2011,Price,168,2025-12-31,0.4236,-0.2144,-0.4625,False,large stocks
+Size,Banz,1981,Price,528,2025-12-31,0.2051,-0.041,-0.4688,False,large stocks
+DelCOA,Richardson et al.,2005,Accounting,240,2025-12-31,0.3278,-0.0771,-0.5053,False,large stocks
+Price,Blume and Husic,1973,Price,624,2025-12-31,0.5882,-0.1145,-0.597,False,large stocks
+MeanRankRevGrowth,"Lakonishok, Shleifer, Vishny",1994,Accounting,372,2025-12-31,0.4211,-0.064,-0.617,False,large stocks
+NetDebtPrice,"Penman, Richardson and Tuna",2007,Accounting,216,2025-12-31,0.2625,-0.2056,-0.6932,False,large stocks
+Herf,Hou and Robinson,2006,Other,228,2025-12-31,0.1079,-0.09,-0.7573,False,large stocks
+BookLeverage,Fama and French,1992,Accounting,396,2025-12-31,0.1521,-0.2458,-0.9678,False,large stocks
+MomOffSeason16YrPlus,Heston and Sadka,2008,Price,204,2025-12-31,0.2373,-0.1366,-0.9689,False,large stocks
+EquityDuration,"Dechow, Sloan and Soliman",2004,Accounting,252,2025-12-31,0.3452,-0.2883,-1.1374,False,large stocks
+OrderBacklog,"Rajgopal, Shevlin, Venkatachalam",2003,Accounting,264,2025-12-31,0.2795,-0.2354,-1.294,False,large stocks
+HerfBE,Hou and Robinson,2006,Other,228,2025-12-31,0.1952,-0.2372,-1.6135,False,large stocks
+SmileSlope,Yan,2011,Options,133,2023-01-31,1.3693,0.8658,4.6686,True,value-weighted
+CPVolSpread,Bali and Hovakimian,2009,Options,157,2023-01-31,0.9763,0.4672,3.4565,True,value-weighted
+Mom6m,Jegadeesh and Titman,1993,Price,384,2025-12-31,1.5339,1.3827,3.3747,True,value-weighted
+ShareIss5Y,Daniel and Titman,2006,Accounting,228,2025-12-31,0.5472,0.4947,3.1543,True,value-weighted
+FirmAgeMom,Zhang,2006,Price,228,2025-12-31,2.191,1.1138,2.6633,True,value-weighted
+Tax,Lev and Nissim,2004,Accounting,252,2025-12-31,0.2153,0.4335,2.6246,True,value-weighted
+DivYieldST,Litzenberger and Ramaswamy,1979,Accounting,552,2025-12-31,0.33,0.2916,2.6218,True,value-weighted
+Mom12m,Jegadeesh and Titman,1993,Price,384,2025-12-31,2.2209,1.255,2.604,True,value-weighted
+GP,Novy-Marx,2013,Accounting,144,2025-12-31,0.3035,0.894,2.5895,True,value-weighted
+AnnouncementReturn,"Chan, Jegadeesh and Lakonishok",1996,Price,348,2025-12-31,0.7748,0.367,2.5702,True,value-weighted
+ExchSwitch,Dharan and Ikenberry,1995,Event,360,2025-12-31,0.3384,0.5743,2.5641,True,value-weighted
+AnalystRevision,"Hawkins, Chamberlin, Daniel",1984,Analyst,492,2025-12-31,0.7829,0.3079,2.5515,True,value-weighted
+dCPVolSpread,"An, Ang, Bali, Cakici",2014,Options,97,2023-01-31,1.5554,0.5782,2.3832,True,value-weighted
+MomOffSeason06YrPlus,Heston and Sadka,2008,Price,204,2025-12-31,0.4523,0.6141,2.3593,True,value-weighted
+CompEquIss,Daniel and Titman,2006,Accounting,228,2025-12-31,0.2253,0.5442,2.3515,True,value-weighted
+CustomerMomentum,Cohen and Frazzini,2008,Other,204,2025-12-31,1.0924,0.507,2.2936,False,value-weighted
+BM,Stattman,1980,Accounting,540,2025-12-31,0.6218,0.5504,2.2578,False,value-weighted
+MomSeason16YrPlus,Heston and Sadka,2008,Price,204,2025-12-31,0.4042,0.5725,2.2128,False,value-weighted
+RDIPO,"Gou, Lev and Shi",2006,Event,228,2025-12-31,0.5429,0.5459,1.9701,False,value-weighted
+BPEBM,"Penman, Richardson and Tuna",2007,Accounting,216,2025-12-31,0.2027,0.3222,1.9421,False,value-weighted
+REV6,"Chan, Jegadeesh and Lakonishok",1996,Analyst,348,2025-12-31,0.3763,0.4483,1.9372,False,value-weighted
+Mom6mJunk,Avramov et al,2007,Price,216,2025-12-31,1.5327,1.0808,1.8841,False,value-weighted
+FEPS,"Cen, Wei, and Zhang",2006,Analyst,228,2025-12-31,0.9237,0.6982,1.762,False,value-weighted
+PayoutYield,Boudoukh et al.,2007,Accounting,216,2025-12-31,0.4363,0.4977,1.732,False,value-weighted
+BetaTailRisk,Kelly and Jiang,2014,Price,132,2025-12-31,0.4597,0.8437,1.7085,False,value-weighted
+MS,Mohanram,2005,Accounting,240,2025-12-31,0.7231,0.3487,1.7057,False,value-weighted
+IndRetBig,Hou,2007,Price,216,2025-12-31,2.295,0.3965,1.6027,False,value-weighted
+dVolCall,"An, Ang, Bali, Cakici",2014,Options,97,2023-01-31,0.6614,0.6114,1.5831,False,value-weighted
+MomVol,Lee and Swaminathan,2000,Price,300,2025-12-31,1.1858,0.9072,1.5292,False,value-weighted
+ShareIss1Y,Pontiff and Woodgate,2008,Accounting,204,2025-12-31,0.5483,0.302,1.5144,False,value-weighted
+EP,Basu,1977,Accounting,576,2025-12-31,0.2982,0.2468,1.5056,False,value-weighted
+roaq,"Balakrishnan, Bartov and Faurel",2010,Accounting,180,2025-12-31,0.3882,0.6601,1.4873,False,value-weighted
+Cash,Palazzo,2012,Accounting,156,2025-12-31,0.3662,0.943,1.3737,False,value-weighted
+EarningsConsistency,Alwathainani,2009,Accounting,192,2025-12-31,0.2539,0.4516,1.3504,False,value-weighted
+XFIN,"Bradshaw, Richardson, Sloan",2006,Accounting,228,2025-12-31,0.745,0.5098,1.3465,False,value-weighted
+Mom12mOffSeason,Heston and Sadka,2008,Price,204,2025-12-31,1.3759,0.8754,1.3419,False,value-weighted
+EarningsForecastDisparity,Da and Warachka,2011,Analyst,168,2025-12-31,0.2048,0.336,1.2466,False,value-weighted
+ChInvIA,Abarbanell and Bushee,1998,Accounting,324,2025-12-31,0.1981,0.1866,1.2257,False,value-weighted
+EarningsStreak,Loh and Warachka,2012,Accounting,156,2025-12-31,0.7161,0.2247,1.2187,False,value-weighted
+ChInv,Thomas and Zhang,2002,Accounting,276,2025-12-31,0.4585,0.2279,1.2105,False,value-weighted
+CBOperProf,Ball et al.,2016,Accounting,108,2025-12-31,0.4784,0.5359,1.2012,False,value-weighted
+NOA,Hirshleifer et al.,2004,Accounting,252,2025-12-31,0.8342,0.2683,1.1666,False,value-weighted
+OrgCap,Eisfeldt and Papanikolaou,2013,Accounting,144,2025-12-31,0.3893,0.2592,1.1188,False,value-weighted
+ChEQ,Lockwood and Prombutr,2010,Accounting,180,2025-12-31,0.2908,0.2183,1.1089,False,value-weighted
+IndIPO,Ritter,1991,Event,408,2025-12-31,0.3048,0.2554,1.0494,False,value-weighted
+DelLTI,Richardson et al.,2005,Accounting,240,2025-12-31,0.0598,0.1095,1.042,False,value-weighted
+Herf,Hou and Robinson,2006,Other,228,2025-12-31,0.3072,0.1436,1.0394,False,value-weighted
+IntMom,Novy-Marx,2012,Price,156,2025-12-31,1.264,0.5841,1.0302,False,value-weighted
+PS,Piotroski,2000,Accounting,300,2025-12-31,1.0504,0.5554,1.0236,False,value-weighted
+ExclExp,"Doyle, Lundholm and Soliman",2003,Analyst,264,2025-12-31,0.0695,0.0938,0.9631,False,value-weighted
+CF,"Lakonishok, Shleifer, Vishny",1994,Accounting,372,2025-12-31,0.7687,0.2926,0.9578,False,value-weighted
+retConglomerate,Cohen and Lou,2012,Price,156,2025-12-31,0.3344,0.2424,0.9477,False,value-weighted
+ChNWC,Soliman,2008,Accounting,204,2025-12-31,0.3165,0.1103,0.9362,False,value-weighted
+MomRev,Chan and Ko,2006,Price,228,2025-12-31,1.2171,0.5776,0.8862,False,value-weighted
+cfp,"Desai, Rajgopal, Venkatachalam",2004,Accounting,252,2025-12-31,0.3203,0.2577,0.8818,False,value-weighted
+NetEquityFinance,"Bradshaw, Richardson, Sloan",2006,Accounting,228,2025-12-31,0.489,0.2638,0.8651,False,value-weighted
+SurpriseRD,"Eberhart, Maxwell and Siddique",2004,Accounting,252,2025-12-31,0.176,0.1008,0.8586,False,value-weighted
+Investment,"Titman, Wei and Xie",2004,Accounting,252,2025-12-31,0.2437,0.1688,0.8493,False,value-weighted
+ForecastDispersion,"Diether, Malloy and Scherbina",2002,Analyst,276,2025-12-31,0.3034,0.2863,0.8378,False,value-weighted
+VolSD,"Chordia, Subra, Anshuman",2001,Trading,288,2025-12-31,0.3408,0.1072,0.8293,False,value-weighted
+DelEqu,Richardson et al.,2005,Accounting,240,2025-12-31,0.129,0.1653,0.803,False,value-weighted
+LRreversal,De Bondt and Thaler,1985,Price,480,2025-12-31,0.3945,0.222,0.729,False,value-weighted
+dNoa,"Hirshleifer, Hou, Teoh, Zhang",2004,Accounting,252,2025-12-31,0.5462,0.1071,0.7248,False,value-weighted
+OPLeverage,Novy-Marx,2011,Accounting,168,2025-12-31,0.3011,0.1867,0.7014,False,value-weighted
+IndMom,Grinblatt and Moskowitz,1999,Price,312,2025-12-31,0.0109,0.113,0.6778,False,value-weighted
+Accruals,Sloan,1996,Accounting,348,2025-12-31,0.5504,0.1155,0.6506,False,value-weighted
+MeanRankRevGrowth,"Lakonishok, Shleifer, Vishny",1994,Accounting,372,2025-12-31,0.4744,0.0943,0.6451,False,value-weighted
+grcapx,Anderson and Garcia-Feijoo,2006,Accounting,228,2025-12-31,0.2604,0.1398,0.5888,False,value-weighted
+CitationsRD,"Hirschleifer, Hsu and Li",2013,Other,144,2025-12-31,0.2062,0.1475,0.5876,False,value-weighted
+GrAdExp,Lou,2014,Accounting,132,2025-12-31,0.4535,0.1987,0.563,False,value-weighted
+DivOmit,"Michaely, Thaler and Womack",1995,Event,359,2025-12-31,0.1319,0.1583,0.5606,False,value-weighted
+RIVolSpread,Bali and Hovakimian,2009,Options,157,2023-01-31,1.0461,0.1562,0.5539,False,value-weighted
+IdioVol3F,Ang et al.,2006,Price,228,2025-12-31,0.9545,0.244,0.5425,False,value-weighted
+Illiquidity,Amihud,2002,Trading,276,2025-12-31,0.3716,0.077,0.5363,False,value-weighted
+EBM,"Penman, Richardson and Tuna",2007,Accounting,216,2025-12-31,0.3115,0.107,0.4888,False,value-weighted
+NetPayoutYield,Boudoukh et al.,2007,Accounting,216,2025-12-31,0.6566,0.1245,0.4527,False,value-weighted
+TotalAccruals,Richardson et al.,2005,Accounting,240,2025-12-31,0.1949,0.0789,0.4156,False,value-weighted
+MomSeason06YrPlus,Heston and Sadka,2008,Price,204,2025-12-31,0.8732,0.1214,0.408,False,value-weighted
+NetDebtPrice,"Penman, Richardson and Tuna",2007,Accounting,216,2025-12-31,0.2503,0.1379,0.385,False,value-weighted
+betaVIX,Ang et al.,2006,Price,228,2025-12-31,1.0841,0.0957,0.3842,False,value-weighted
+IdioVolAHT,"Ali, Hwang, and Trombley",2003,Price,264,2025-12-31,0.9004,0.1585,0.3812,False,value-weighted
+PctAcc,"Hafzalla, Lundholm, Van Winkle",2011,Accounting,168,2025-12-31,0.0803,0.0684,0.3702,False,value-weighted
+DelBreadth,"Chen, Hong and Stein",2002,13F,276,2025-12-31,0.1343,0.0631,0.2883,False,value-weighted
+ChNNCOA,Soliman,2008,Accounting,204,2025-12-31,0.3214,0.0447,0.263,False,value-weighted
+AbnormalAccruals,Xie,2001,Accounting,288,2025-12-31,0.5553,0.065,0.2511,False,value-weighted
+ChForecastAccrual,Barth and Hutton,2004,Analyst,252,2025-12-31,0.2619,0.0355,0.2275,False,value-weighted
+MaxRet,"Bali, Cakici, and Whitelaw",2011,Price,168,2025-12-31,0.8529,0.1041,0.2259,False,value-weighted
+RIO_Disp,Nagel,2005,13F,240,2025-12-31,0.3683,0.0744,0.219,False,value-weighted
+AM,Fama and French,1992,Accounting,396,2025-12-31,0.2179,0.0613,0.203,False,value-weighted
+ChangeInRecommendation,Jegadeesh et al.,2004,Analyst,252,2025-12-31,0.1773,0.0274,0.1966,False,value-weighted
+zerotrade1M,Liu,2006,Trading,228,2025-12-31,0.3459,0.0632,0.1913,False,value-weighted
+ChNAnalyst,Scherbina,2008,Analyst,204,2025-12-31,0.6155,0.0343,0.1772,False,value-weighted
+PctTotAcc,"Hafzalla, Lundholm, Van Winkle",2011,Accounting,168,2025-12-31,0.1736,0.0309,0.1622,False,value-weighted
+TrendFactor,"Han, Zhou, Zhu",2016,Price,108,2025-12-31,1.1643,0.0748,0.1527,False,value-weighted
+ShareVol,"Datar, Naik and Radcliffe",1998,Trading,324,2025-12-31,0.2278,0.0365,0.1514,False,value-weighted
+AccrualsBM,Bartov and Kim,2004,Accounting,252,2025-12-31,0.3945,0.0841,0.1455,False,value-weighted
+DolVol,"Brennan, Chordia, Subra",1998,Trading,324,2025-12-31,0.1442,0.0203,0.0993,False,value-weighted
+BetaLiquidityPS,Pastor and Stambaugh,2003,Price,264,2025-12-31,0.3236,0.0216,0.0954,False,value-weighted
+ResidualMomentum,"Blitz, Huij and Martens",2011,Price,168,2025-12-31,0.7143,0.0183,0.078,False,value-weighted
+MomSeasonShort,Heston and Sadka,2008,Price,204,2025-12-31,0.9729,0.0152,0.0397,False,value-weighted
+IntanSP,Daniel and Titman,2006,Accounting,228,2025-12-31,0.4628,0.01,0.0279,False,value-weighted
+BMdec,Fama and French,1992,Accounting,396,2025-12-31,0.5217,0.0047,0.0216,False,value-weighted
+MomOffSeason,Heston and Sadka,2008,Price,204,2025-12-31,0.8506,0.0016,0.0033,False,value-weighted
+zerotrade6M,Liu,2006,Trading,228,2025-12-31,0.4403,-0.0045,-0.0133,False,value-weighted
+MomOffSeason16YrPlus,Heston and Sadka,2008,Price,204,2025-12-31,0.278,-0.0042,-0.0193,False,value-weighted
+ConvDebt,Valta,2016,Accounting,108,2025-12-31,0.1969,-0.0154,-0.0502,False,value-weighted
+sfe,"Elgers, Lo and Pfeiffer",2001,Analyst,288,2025-12-31,1.1006,-0.0321,-0.0651,False,value-weighted
+IntanEP,Daniel and Titman,2006,Accounting,228,2025-12-31,0.3745,-0.0185,-0.0688,False,value-weighted
+Leverage,Bhandari,1988,Accounting,444,2025-12-31,0.2926,-0.022,-0.0723,False,value-weighted
+CoskewACX,"Ang, Chen and Xing",2006,Price,228,2025-12-31,0.1694,-0.018,-0.0758,False,value-weighted
+zerotrade12M,Liu,2006,Trading,228,2025-12-31,0.4335,-0.0283,-0.0845,False,value-weighted
+EarnSupBig,Hou,2007,Accounting,216,2025-12-31,0.2761,-0.0265,-0.1144,False,value-weighted
+RealizedVol,Ang et al.,2006,Price,228,2025-12-31,0.8397,-0.0654,-0.1302,False,value-weighted
+Recomm_ShortInterest,"Drake, Rees and Swanson",2011,Analyst,168,2025-12-31,0.3297,-0.0751,-0.1481,False,value-weighted
+EarningsSurprise,"Foster, Olsen and Shevlin",1984,Accounting,492,2025-12-31,0.6134,-0.0208,-0.1901,False,value-weighted
+DelNetFin,Richardson et al.,2005,Accounting,240,2025-12-31,0.2578,-0.024,-0.1982,False,value-weighted
+EquityDuration,"Dechow, Sloan and Soliman",2004,Accounting,252,2025-12-31,0.5983,-0.0525,-0.2153,False,value-weighted
+grcapx3y,Anderson and Garcia-Feijoo,2006,Accounting,228,2025-12-31,0.2063,-0.0617,-0.2362,False,value-weighted
+OScore,Dichev,1998,Accounting,324,2025-12-31,1.3934,-0.0811,-0.2393,False,value-weighted
+DivInit,"Michaely, Thaler and Womack",1995,Event,360,2025-12-31,0.6004,-0.068,-0.2615,False,value-weighted
+ChTax,Thomas and Zhang,2011,Accounting,168,2025-12-31,0.3637,-0.07,-0.2862,False,value-weighted
+DivSeason,Hartzmark and Salomon,2013,Event,144,2025-12-31,0.2749,-0.0274,-0.3079,False,value-weighted
+RDAbility,"Cohen, Diether and Malloy",2013,Accounting,144,2025-12-31,0.4002,-0.1386,-0.3188,False,value-weighted
+RDS,Landsman et al.,2011,Accounting,168,2025-12-31,0.1682,-0.054,-0.4039,False,value-weighted
+RDcap,Li,2011,Accounting,168,2025-12-31,0.4263,-0.1923,-0.4721,False,value-weighted
+ChAssetTurnover,Soliman,2008,Accounting,204,2025-12-31,0.3433,-0.0711,-0.4742,False,value-weighted
+STreversal,Jegadeesh,1990,Price,420,2025-12-31,1.24,-0.1683,-0.4865,False,value-weighted
+AssetGrowth,"Cooper, Gulen and Schill",2008,Accounting,204,2025-12-31,0.8867,-0.1721,-0.5018,False,value-weighted
+fgr5yrLag,La Porta,1996,Analyst,348,2025-12-31,0.4903,-0.2002,-0.5206,False,value-weighted
+MomSeason11YrPlus,Heston and Sadka,2008,Price,204,2025-12-31,0.6777,-0.158,-0.6017,False,value-weighted
+IntanCFP,Daniel and Titman,2006,Accounting,228,2025-12-31,0.4674,-0.1853,-0.6057,False,value-weighted
+std_turn,"Chordia, Subra, Anshuman",2001,Trading,288,2025-12-31,0.8373,-0.3529,-0.7424,False,value-weighted
+Size,Banz,1981,Price,528,2025-12-31,0.3122,-0.1459,-0.7594,False,value-weighted
+Frontier,Nguyen and Swanson,2009,Accounting,192,2025-12-31,0.3016,-0.4017,-0.7742,False,value-weighted
+InvGrowth,Belo and Lin,2012,Accounting,156,2025-12-31,0.5935,-0.2788,-0.8188,False,value-weighted
+Price,Blume and Husic,1973,Price,624,2025-12-31,0.8874,-0.2865,-0.8294,False,value-weighted
+DelFINL,Richardson et al.,2005,Accounting,240,2025-12-31,0.3773,-0.1427,-0.8779,False,value-weighted
+EntMult,Loughran and Wellman,2011,Accounting,168,2025-12-31,0.518,-0.4444,-0.9029,False,value-weighted
+OrderBacklog,"Rajgopal, Shevlin, Venkatachalam",2003,Accounting,264,2025-12-31,0.3311,-0.1717,-0.9322,False,value-weighted
+CompositeDebtIssuance,"Lyandres, Sun and Zhang",2008,Accounting,204,2025-12-31,0.0567,-0.1917,-1.0562,False,value-weighted
+RIO_Volatility,Nagel,2005,13F,240,2025-12-31,0.06,-0.6012,-1.0939,False,value-weighted
+HerfBE,Hou and Robinson,2006,Other,228,2025-12-31,0.282,-0.198,-1.1449,False,value-weighted
+IntanBM,Daniel and Titman,2006,Accounting,228,2025-12-31,0.4648,-0.4245,-1.2587,False,value-weighted
+hire,"Bazdresch, Belo and Lin",2014,Other,132,2025-12-31,0.1493,-0.4766,-1.2766,False,value-weighted
+CashProd,Chandrashekar and Rao,2009,Accounting,192,2025-12-31,0.1091,-0.3695,-1.3569,False,value-weighted
+NetDebtFinance,"Bradshaw, Richardson, Sloan",2006,Accounting,228,2025-12-31,0.1855,-0.404,-1.4843,False,value-weighted
+InvestPPEInv,"Lyandres, Sun and Zhang",2008,Accounting,204,2025-12-31,0.4062,-0.2782,-1.6162,False,value-weighted
+RIO_MB,Nagel,2005,13F,240,2025-12-31,0.3747,-0.4322,-1.633,False,value-weighted
+MomSeason,Heston and Sadka,2008,Price,204,2025-12-31,0.9372,-0.6287,-1.8107,False,value-weighted
+OptionVolume1,Johnson and So,2012,Options,153,2025-09-30,0.3861,-0.4035,-1.9885,False,value-weighted
+RIO_Turnover,Nagel,2005,13F,240,2025-12-31,0.0284,-0.8028,-2.1032,False,value-weighted
+DelCOA,Richardson et al.,2005,Accounting,240,2025-12-31,0.3032,-0.433,-2.4154,False,value-weighted

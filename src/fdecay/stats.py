@@ -32,7 +32,15 @@ def fe_group_coefs(ret: np.ndarray, labels: np.ndarray, n_groups: int,
     idx = np.arange(n_groups - 1)
     xx[:, idx, idx] += nd.sum(axis=1)
     xy = (sd - nd * (s_i * inv)[:, :, None]).sum(axis=1)
-    return np.linalg.solve(xx, xy[:, :, None])[:, :, 0]
+    # A bootstrap draw can miss a short period completely. Its coefficient does not exist, so the
+    # draw is returned as NaN rather than guessed; ci() refuses if this is more than 1% of draws.
+    empty = (nd.sum(axis=1) == 0).any(axis=1)
+    if weights is None and empty.any():
+        raise ValueError("a period has no observations")
+    xx[empty] = np.eye(idx.size)
+    out = np.linalg.solve(xx, xy[:, :, None])[:, :, 0]
+    out[empty] = np.nan
+    return out
 
 
 def mean_in_sample(ret: np.ndarray, labels: np.ndarray, weights: np.ndarray | None = None) -> np.ndarray:
@@ -62,6 +70,10 @@ def block_weights(n_months: int, block: int, draws: int, seed: int) -> np.ndarra
 def ci(draws: np.ndarray, level: float = 0.95) -> tuple[float, float]:
     """Percentile bootstrap interval."""
     a = (1 - level) / 2
+    bad = np.isnan(draws)
+    if bad.mean() > 0.01:
+        raise ValueError(f"{bad.mean():.1%} of bootstrap draws are undefined")
+    draws = draws[~bad]
     lo, hi = np.quantile(draws, [a, 1 - a])
     return float(lo), float(hi)
 

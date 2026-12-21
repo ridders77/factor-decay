@@ -1,0 +1,133 @@
+{
+ "dropped_no_in_sample_return": {
+  "main": [],
+  "clear + likely": [
+   "FirmAge",
+   "GrSaleToGrOverhead",
+   "VarCF"
+  ],
+  "large stocks": [
+   "ChNAnalyst",
+   "PriceDelayRsq",
+   "RDcap"
+  ],
+  "value-weighted": [
+   "BookLeverage",
+   "CredRatDG",
+   "DelCOL",
+   "OrderBacklogChg",
+   "PriceDelayRsq",
+   "RD",
+   "ReturnSkew",
+   "ReturnSkew3F",
+   "RevenueSurprise",
+   "tang"
+  ]
+ },
+ "h4_validation": {
+  "months": 312,
+  "first_month": "2000-01-31",
+  "train_months": 168,
+  "signals": 163,
+  "dropped": [
+   "ChNAnalyst",
+   "RDcap"
+  ],
+  "model": {
+   "top": 0.35995534630064835,
+   "bottom": 0.26160964271236886,
+   "spread": 0.09834570358827949,
+   "se": 0.09866478436523479,
+   "t": 0.9967660115105088,
+   "top_t": 2.8796273960799614,
+   "months": 144
+  },
+  "in_sample_mean_only": {
+   "top": 0.48470564706814895,
+   "bottom": 0.14226158870324318,
+   "spread": 0.3424440583649059,
+   "se": 0.12968831378630805,
+   "t": 2.6405159290540463,
+   "top_t": 3.4485864763276397,
+   "months": 144
+  }
+ },
+ "h5_persistence": {
+  "main": {
+   "signals": 130,
+   "rank_correlation": 0.20582513416815745,
+   "top": 0.46677589724499147,
+   "bottom": 0.19551029308659526,
+   "spread": 0.2712656041583962,
+   "se": 0.14624103619242967,
+   "t": 1.8549212397637438,
+   "top_t": 3.0019835528896004,
+   "months": 144
+  },
+  "clear + likely": {
+   "signals": 166,
+   "rank_correlation": 0.25054616190333695,
+   "top": 0.5546982075279191,
+   "bottom": 0.1634773390534371,
+   "spread": 0.3912208684744821,
+   "se": 0.16579182077433555,
+   "t": 2.3597115143996468,
+   "top_t": 3.3222875147522295,
+   "months": 144
+  },
+  "large stocks": {
+   "signals": 128,
+   "rank_correlation": 0.19559664416947892,
+   "top": 0.23994373562573454,
+   "bottom": 0.12856340810106476,
+   "spread": 0.11138032752466977,
+   "se": 0.18115785115857935,
+   "t": 0.6148247333049411,
+   "top_t": 1.2965056337369898,
+   "months": 144
+  },
+  "value-weighted": {
+   "signals": 122,
+   "rank_correlation": 0.07319468906652216,
+   "top": 0.2237149972155306,
+   "bottom": 0.08072810395540264,
+   "spread": 0.1429868932601279,
+   "se": 0.15006403278574687,
+   "t": 0.9528392020776669,
+   "top_t": 1.3655346950502782,
+   "months": 144
+  }
+ },
+ "survivor_counts": {
+  "large stocks": {
+   "signals": 159,
+   "t_above_1.96": 24,
+   "expected_by_luck": 3.975,
+   "fdr_10pct": 16,
+   "mean_t": 0.950150432922616,
+   "sd_t": 1.1197224253107814,
+   "median_post_mean": 0.17997097679232535,
+   "share_positive": 0.8176100628930818
+  },
+  "main": {
+   "signals": 162,
+   "t_above_1.96": 44,
+   "expected_by_luck": 4.05,
+   "fdr_10pct": 45,
+   "mean_t": 1.3665845009825477,
+   "sd_t": 1.4620658779331437,
+   "median_post_mean": 0.25829731769024045,
+   "share_positive": 0.8765432098765432
+  },
+  "value-weighted": {
+   "signals": 152,
+   "t_above_1.96": 19,
+   "expected_by_luck": 3.8000000000000003,
+   "fdr_10pct": 15,
+   "mean_t": 0.5552933588841531,
+   "sd_t": 1.2009259626995679,
+   "median_post_mean": 0.10243594557824602,
+   "share_positive": 0.6776315789473685
+  }
+ }
+}

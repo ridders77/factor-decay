@@ -1,0 +1,21 @@
+quantity,estimate,ci_low,ci_high,signals,sample
+"in-sample mean, %/month",0.74485,0.65492,0.83607,165,main
+"post-sample change, %/month",-0.25335,-0.38649,-0.09087,165,main
+"post-sample change, % of in-sample",-34.01373,-52.56903,-12.16577,165,main
+"post-publication change, %/month",-0.42584,-0.56208,-0.2711,165,main
+"post-publication change, % of in-sample",-57.17091,-71.88216,-37.93548,165,main
+"in-sample mean, %/month",0.69876,0.61589,0.78339,209,clear + likely
+"post-sample change, %/month",-0.23907,-0.36223,-0.09673,209,clear + likely
+"post-sample change, % of in-sample",-34.21368,-52.1913,-13.76746,209,clear + likely
+"post-publication change, %/month",-0.38019,-0.50373,-0.24374,209,clear + likely
+"post-publication change, % of in-sample",-54.40852,-68.86173,-36.59744,209,clear + likely
+"in-sample mean, %/month",0.56231,0.46128,0.6686,162,large stocks
+"post-sample change, %/month",-0.22269,-0.34323,-0.07181,162,large stocks
+"post-sample change, % of in-sample",-39.60222,-63.52057,-12.32009,162,large stocks
+"post-publication change, %/month",-0.34773,-0.50273,-0.17568,162,large stocks
+"post-publication change, % of in-sample",-61.83965,-85.19517,-33.19251,162,large stocks
+"in-sample mean, %/month",0.53849,0.43643,0.64119,155,value-weighted
+"post-sample change, %/month",-0.22732,-0.36454,-0.04647,155,value-weighted
+"post-sample change, % of in-sample",-42.21362,-71.87805,-8.21143,155,value-weighted
+"post-publication change, %/month",-0.39716,-0.53687,-0.24226,155,value-weighted
+"post-publication change, % of in-sample",-73.75327,-96.38367,-47.54495,155,value-weighted

@@ -113,3 +113,12 @@ def test_multiple_testing():
     assert stats.benjamini_hochberg(p, 0.05).all()
     assert list(stats.benjamini_hochberg(p, 0.03)) == [False, True, False]
     assert stats.p_normal(1.959964) == pytest.approx(0.05, abs=1e-6)
+
+
+def test_undefined_draws_are_nan_and_refused():
+    ret = np.array([[2.0, 1.0], [4.0, 1.0], [1.0, 0.0]])
+    lab = np.array([[0, 0], [0, 0], [1, 1]])
+    out = stats.fe_group_coefs(ret, lab, 2, np.array([[1, 1, 1], [2, 1, 0]]))
+    assert out[0, 0] == pytest.approx(-1.5) and np.isnan(out[1, 0])
+    with pytest.raises(ValueError):
+        stats.ci(out[:, 0])
