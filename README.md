@@ -1,5 +1,7 @@
 # Factor decay
 
+Write-up on my website: <https://ridders77.github.io/factor-decay/>
+
 Do published stock-return signals stop working, and has the decay sped up? A test on 165 US
 predictors with returns to December 2025, extending McLean & Pontiff (2016).
 
